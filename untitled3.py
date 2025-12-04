@@ -9,9 +9,10 @@ Original file is located at
 
 n = int(input("enter a positive integer"))
 print(n)
-s = 0
 tong = 0
-while tong <n:
-  s += tong
-  tong += 2
-  print(f"The sum of 1 to {n} is {s}")
+s = 0
+while s <n:
+  if s % 2 == 0:
+    tong += s
+  s += 2
+print(f"The sum of 1 to {n} is {s}:",tong)
